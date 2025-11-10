@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShapkinLaba14ISRPO", "ShapkinLaba14ISRPO\ShapkinLaba14ISRPO.csproj", "{2B4A5C29-5937-485F-B803-72E62CB1B60B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBinding", "DataBinding\DataBinding.csproj", "{F96C6ECB-816C-42A2-8D44-164F6AAB1954}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ListBox", "ListBox\ListBox.csproj", "{9C285FBE-20CF-4EDF-A795-5D35A4214B66}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InvoiceManagement", "InvoiceManagement\InvoiceManagement.csproj", "{F9B87467-2770-4541-BB4C-49588E6B3412}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B4A5C29-5937-485F-B803-72E62CB1B60B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B4A5C29-5937-485F-B803-72E62CB1B60B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B4A5C29-5937-485F-B803-72E62CB1B60B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B4A5C29-5937-485F-B803-72E62CB1B60B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F96C6ECB-816C-42A2-8D44-164F6AAB1954}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F96C6ECB-816C-42A2-8D44-164F6AAB1954}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F96C6ECB-816C-42A2-8D44-164F6AAB1954}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F96C6ECB-816C-42A2-8D44-164F6AAB1954}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C285FBE-20CF-4EDF-A795-5D35A4214B66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C285FBE-20CF-4EDF-A795-5D35A4214B66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C285FBE-20CF-4EDF-A795-5D35A4214B66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C285FBE-20CF-4EDF-A795-5D35A4214B66}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9B87467-2770-4541-BB4C-49588E6B3412}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9B87467-2770-4541-BB4C-49588E6B3412}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9B87467-2770-4541-BB4C-49588E6B3412}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9B87467-2770-4541-BB4C-49588E6B3412}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1EAD82E-CE9D-40DA-BDC1-7D24965DAC46}
+	EndGlobalSection
+EndGlobal
