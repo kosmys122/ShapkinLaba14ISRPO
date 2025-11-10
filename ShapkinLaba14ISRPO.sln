@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ListBox", "ListBox\ListBox.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InvoiceManagement", "InvoiceManagement\InvoiceManagement.csproj", "{F9B87467-2770-4541-BB4C-49588E6B3412}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleLoginApp", "SimpleLoginApp\SimpleLoginApp.csproj", "{6E95C583-6EB6-49ED-9F5C-57F4933520FC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{F9B87467-2770-4541-BB4C-49588E6B3412}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F9B87467-2770-4541-BB4C-49588E6B3412}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F9B87467-2770-4541-BB4C-49588E6B3412}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E95C583-6EB6-49ED-9F5C-57F4933520FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E95C583-6EB6-49ED-9F5C-57F4933520FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E95C583-6EB6-49ED-9F5C-57F4933520FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E95C583-6EB6-49ED-9F5C-57F4933520FC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
